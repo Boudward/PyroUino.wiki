@@ -132,12 +132,9 @@ Prix approximatifs permettant de se donner une idée du prix Table+Bornier en fo
  
 # Améliorations possibles :
 ## Pupitre
-* Mot de passe à l’allumage ? Idem pour autoriser le tir ? 
+* Mot de passe à l’allumage
 * Possibilité de piloter plusieurs borniers avec une seule table
-* Affichage des tests de continuité du bornier et de l’état des batteries
-* Permettre l’enregistrement de plusieurs séquences en leur attribuant un nom, et choisir la séquence voulue lors de la sélection du mode semi-auto
 * Permettre de charger ou télécharger depuis l’ordinateur une séquence d’enregistrement
-* Emission d’un BIP sonore pour chaque mise à feu (si plusieurs départs simultanés alors plusieurs BIPs à la chaine)
 
 ## Bornier
 * Intégration d’un afficheur LCD pour afficher les résultats de continuité et des tensions des batteries (courant fort et courant faible)
