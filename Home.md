@@ -4,7 +4,7 @@ Réalisation d’un dispositif de tir pyrotechnique composé de deux modules aut
 
 # Modifications :
 * V1.1 – 30/12/15 – Remplacement du « maitre » par une tablette tactile
-* V1.1 – 13/09/15 – Création   
+* V1   – 13/09/15 – Création   
 
 # Fonctionnement global - Introduction :
 
