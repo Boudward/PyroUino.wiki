@@ -34,10 +34,8 @@ Permet l’affichage d’infos transmises par le bornier (état des lignes, qual
   Boutons:
 * TIR et SEQ. = permet de basculer en mode TIR et SEQUENCEUR
 
-
-Mode Test
-
 ![](https://cloud.githubusercontent.com/assets/13727795/12074291/48b60e74-b14a-11e5-9276-0c6331e2c8ab.JPG)
+
 
 **Mode SEQUENCEUR :**
 Permet d’enregistrer des séquences de tir
@@ -53,10 +51,8 @@ Permet d’enregistrer des séquences de tir
 * Flèches gauche et droite=permet d’augmenter ou diminuer la valeur du chrono
 * Man. SEQ1, SEQ2 et SEQ3=permet d’enregistrer plusieurs équences différentes (nota : Manuel ne peut être enregistré, car permet uniquement les tirs en mode manuel)
 
-
-Affichage mode « séquenceur » 
-
 ![](https://cloud.githubusercontent.com/assets/13727795/12074293/48b78bd2-b14a-11e5-84b2-d7040cb30a6c.JPG)
+
 
 **Mode TIR :**
 Permet de tirer. Ce mode doit être protégé par un mot de passe
@@ -71,12 +67,8 @@ Permet de tirer. Ce mode doit être protégé par un mot de passe
 * STOP/START : permet de démarrer et arrêter le chronomètre
 * Man. SEQ1, SEQ2 et SEQ3=de choisir le mode manuel ou la séquence à tirer
 
- 
-Affichage mode « Tir » 
-
 ![](https://cloud.githubusercontent.com/assets/13727795/12074292/48b62044-b14a-11e5-9077-e7790bdc8bf8.JPG)
  
-
 
 ### Matériel :
 
