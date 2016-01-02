@@ -19,43 +19,64 @@ _Le nombre de lignes n’est pas fixé. Il peut varier sachant que l’interface
 Pour les néophytes de la pyrotechnie : les artifices sont lancés par le biais d’inflammateurs électriques que l’on déclenche avec un courant de forte intensité (1A environ). Dans notre cas, on se sert du bornier (sur lesquels sont branchés différentes lignes, elles-mêmes composés de plusieurs inflammateurs en série) pour alimenter les lignes, par l’intermédiaire de relais électromécaniques. Le bornier est situé à proximité directe des artifices. L’artificier quand à lui se place où il le souhaite en fonction du site (en général, pas très loin de la buvette…)
 
  
-# Fonctionnement :
+# Composition :
 ## Pupitre :
 ### Architecture détaillée :
 
-Ecran :
-Permet l’affichage des informations suivantes :
-* Mode en cours (test/tir/enregistrement,…). En plus de l’indication en toute lettre, un bandeau change de couleur selon le type de mode sélectionné (par exemple noir = test, rouge =tir, enregistrement = vert,…)
-* Numéros et états des lignes : ligne non tirée (numéro en rouge par exemple) / ligne tirée (numéro en vert par exemple). En phase test tous les numéros sont en noir.
-* Tension de la batterie 
-* Chronomètre
-* Message pour l’utilisateur du genre « table verrouillée » si l’on est en mode tir et que la sécurité de tir est encore active ou « batterie faible » si l’on descend en dessous d’un niveau de charge donné de la batterie.
+**Mode TEST :**
+Permet l’affichage d’infos transmises par le bornier (état des lignes, qualité de la transmission sans fil, tensions des batteries,…)
 
-Exemple d’affichage pour une table de 30 lignes
+  Affichage :
+* « HF : OK »= état de la connexion sans fil avec le bornier (en parenthèse le temps en millisecondes du retour d’information)(si connexion non établie, alors affichage de tirets)
+* « Vbornier »= la tension de la batterie du bornier
+* « Vtir»= la tension de la batterie de tir reliée au bornier
+* 1 à 30 = état des lignes (en noir si il y a une continuité sur la ligne, sinon en gris)
+  Boutons:
+* TIR et SEQ. = permet de basculer en mode TIR et SEQUENCEUR
+
 
 Mode Test
 
 ![](https://cloud.githubusercontent.com/assets/13727795/12074291/48b60e74-b14a-11e5-9276-0c6331e2c8ab.JPG)
 
+**Mode SEQUENCEUR :**
+Permet d’enregistrer des séquences de tir
+
+  Affichage : 
+* HF, Vbornier et Vtir : inchangé, voir mode précédent
+* Sequenceur= mode actif
+* Chronomètre = Affichage du temps (heures : minutes : secondes : millisecondes)
+
+  Boutons :
+* SEQ. = permet de désactiver le mode séquenceur
+* 1 à 30= enregistre le temps de déclenchement de la ligne (temps affiché au chronomètre au moment où l’on appuie sur le bouton). Un appui long permet d’effacer le temps. Lorsqu’un temps est affecté à la ligne, celui-ci s’affiche sous le numéro
+* Flèches gauche et droite=permet d’augmenter ou diminuer la valeur du chrono
+* Man. SEQ1, SEQ2 et SEQ3=permet d’enregistrer plusieurs équences différentes (nota : Manuel ne peut être enregistré, car permet uniquement les tirs en mode manuel)
+
+
 Affichage mode « séquenceur » 
 
 ![](https://cloud.githubusercontent.com/assets/13727795/12074293/48b78bd2-b14a-11e5-84b2-d7040cb30a6c.JPG)
+
+**Mode TIR :**
+Permet de tirer. Ce mode doit être protégé par un mot de passe
+
+  Affichage : 
+* HF, Vbornier, Vtir et Chronomètre : inchangé, voir mode précédent
+* TIR= mode actif
+
+  Boutons :
+* TIR = permet de désactiver le mode tir
+* 1 à 30= déclenche le tir de la ligne (même si une séquence est choisie, une ligne peut être tirée manuellement). Si un temps de déclenchement de la ligne est enregistré, celui est affiché sous le numéro de la ligne.
+* STOP/START : permet de démarrer et arrêter le chronomètre
+* Man. SEQ1, SEQ2 et SEQ3=de choisir le mode manuel ou la séquence à tirer
+
  
 Affichage mode « Tir » 
 
 ![](https://cloud.githubusercontent.com/assets/13727795/12074292/48b62044-b14a-11e5-9077-e7790bdc8bf8.JPG)
  
 
-* Système HF :
-Diffuse les consignes (mode TIR enclenché et sécurité déverrouillé, tir ligne n°…, etc.) au bornier.
-
-
-Sélecteur de mode :
-Permet de sélectionner le mode du pupitre parmi les suivants :
-* Test : Mode passif sans action particulière. Permet de tester les boutons de tir (le numéro de ligne change de couleur sur l’écran LCD si le bouton est enfoncé par exemple) et de vérifier l’état de charge de la batterie. Peut permettre de faire une répétition par exemple. Peut également permettre de visualiser la séquence de tir enregistrée.
-* Enregistrement : Dans ce mode, le chronomètre est piloté par une molette. Lorsque que l’on appuie sur une ligne, la table enregistre le temps et la ligne correspondante. Cela permet donc d’enregistrer tout une conduite pyrotechnique. L’enregistrement est conservé dans une mémoire permanente, ce qui permet de conserver un enregistrement même si l’on éteinte la table ou enlève la pile. L’enregistrement d’une séquence efface l’enregistrement précédent. Cela permet par la suite de tirer le feu en mode semi-auto. 
-* Tir : Dans ce mode (sous réserve d’avoir déverrouillé la sécurité),  la table envoi l’ordre à l’émetteur d’activer la batterie et tir et transmet en temps réels les ordres de tir (selon l’état des boutons du pupitre). Le chronomètre démarre automatique dès la première mise à feu.
-* Tir  enregistré : Dans ce mode (sous réserve d’avoir déverrouillé la sécurité),  la table envoi l’ordre à l’émetteur d’activer la batterie et tir et transmet les ordres de tir en fonction de la séquence pré-enregistré. La séquence démarre dès l’appui sur un premier bouton et déclenche également le chronomètre. Il est cependant possible dans ce mode de déclencher manuellement une ligne (pour anticiper un effet, ou faire partir une ligne de secours par exemple).
 
 ### Matériel :
 
